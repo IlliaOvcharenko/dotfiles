@@ -77,6 +77,10 @@ vim.lsp.enable('pyright')
 vim.lsp.config('clangd', {})
 vim.lsp.enable('clangd')
 
+vim.lsp.config('rust_analyzer', {})
+vim.lsp.enable('rust_analyzer')
+
+
 local g = vim.g
 local o = vim.opt
 local map = vim.api.nvim_set_keymap
