@@ -16,7 +16,9 @@
           "${scratch}",
           "${agentDir}/skills",
           "${agentDir}/prompts",
-          "${agentDir}/install"
+          "${agentDir}/install",
+          "${agentDir}/git",
+          "${agentDir}/npm/node_modules"
         ],
         "externalRead": "ask",
         "writeRoots": [
