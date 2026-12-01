@@ -5,7 +5,7 @@
   "defaultTools": ["+codemode"],
   "packages": [
     "npm:pi-web-access",
-    "git:git@github-personal:IlliaOvcharenko/pi-permission"
+    "git:github.com/IlliaOvcharenko/pi-permission"
   ],
   "tuiMode": "regular",
   "lastChangelogVersion": "1.5.2",
